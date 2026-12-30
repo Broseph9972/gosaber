@@ -16,3 +16,4 @@ func _ready():
 func _process(_delta):
 	var beats_left = hit_beat - $"../Conductor".beat
 	position.z = -beats_left * speed
+	add_to_group("blocks")
