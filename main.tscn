@@ -1,12 +1,11 @@
 [gd_scene format=3 uid="uid://dbxj1p4jafbpb"]
 
 [ext_resource type="AudioStream" uid="uid://c4ovnm3cj5xcw" path="res://test audio.wav" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://gjhbrnm7q0xb" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="Script" uid="uid://qrxuwgv81cx1" path="res://conductor.gd" id="2_h2yge"]
-[ext_resource type="Script" uid="uid://dwmufvkfssmpq" path="res://block.gd" id="3_h2yge"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_1bvp3"]
 
 [node name="Main" type="Node3D" unique_id=1334217686]
+script = ExtResource("1_h2yge")
 
 [node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=581510488]
 stream = ExtResource("1_0xm2m")
@@ -16,9 +15,13 @@ script = ExtResource("2_h2yge")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=402084731]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
 
-[node name="Block" type="MeshInstance3D" parent="." unique_id=1605454279]
-mesh = SubResource("BoxMesh_1bvp3")
-script = ExtResource("3_h2yge")
-
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1115005606]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[node name="MenuButton" type="Button" parent="."]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 24
+text = "Menu"
