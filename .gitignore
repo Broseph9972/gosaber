@@ -5,10 +5,15 @@
 /android/
 
 # Exported games
-/builds/
 *.apk
 *.aab
 *.idsig
+/builds/*
+
+# ...except the phone build, which I want on GitHub
+!/builds/android/
+/builds/android/*
+!/builds/android/gosaber.apk
 
 # Signing keys, never share these
 *.keystore
