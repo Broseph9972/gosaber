@@ -4,6 +4,28 @@
 
 [sub_resource type="BoxMesh" id="BoxMesh_1bvp3"]
 
+[sub_resource type="StandardMaterial3D" id="Mat_arrow"]
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PrismMesh" id="Prism_arrow"]
+material = SubResource("Mat_arrow")
+size = Vector3(0.45, 0.7, 0.04)
+
+[sub_resource type="CylinderMesh" id="Cylinder_dot"]
+material = SubResource("Mat_arrow")
+top_radius = 0.18
+bottom_radius = 0.18
+height = 0.04
+
 [node name="Block" type="MeshInstance3D" unique_id=498038929]
 mesh = SubResource("BoxMesh_1bvp3")
 script = ExtResource("1_im0tn")
+
+[node name="Arrow" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.52)
+mesh = SubResource("Prism_arrow")
+
+[node name="Dot" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0.52)
+mesh = SubResource("Cylinder_dot")

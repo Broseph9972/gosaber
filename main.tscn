@@ -4,10 +4,11 @@
 [ext_resource type="Script" uid="uid://gjhbrnm7q0xb" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="Script" uid="uid://qrxuwgv81cx1" path="res://conductor.gd" id="2_h2yge"]
 [ext_resource type="Script" uid="uid://cs0gx57c16vgy" path="res://swipe.gd" id="4_1bvp3"]
-[ext_resource type="Script" path="res://hit_guide.gd" id="5_guide"]
+[ext_resource type="Script" uid="uid://cvm32xgeug187" path="res://hit_guide.gd" id="5_guide"]
 
 [node name="Main" type="Node3D" unique_id=1334217686]
 script = ExtResource("1_h2yge")
+map_path = "res://maps/downloaded/unknown-ben/ExpertPlusStandard.dat"
 
 [node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=581510488]
 stream = ExtResource("1_0xm2m")
@@ -31,5 +32,5 @@ text = "Menu"
 [node name="Swipe" type="Node2D" parent="." unique_id=1780283872]
 script = ExtResource("4_1bvp3")
 
-[node name="HitGuide" type="Node2D" parent="."]
+[node name="HitGuide" type="Node2D" parent="." unique_id=2022383623]
 script = ExtResource("5_guide")

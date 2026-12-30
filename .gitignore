@@ -1,3 +1,9 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Beat Saber maps for my own testing only, not mine to share
+/maps/downloaded/
+
+# Exported games
+/builds/
