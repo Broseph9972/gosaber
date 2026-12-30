@@ -1,9 +1,28 @@
-# Godot 4+ specific ignores
+# Godot's cache, it rebuilds this by itself
 .godot/
+
+# Godot's Android build files
 /android/
+
+# Exported games
+/builds/
+*.apk
+*.aab
+*.idsig
+
+# Signing keys, never share these
+*.keystore
+*.jks
 
 # Beat Saber maps for my own testing only, not mine to share
 /maps/downloaded/
 
-# Exported games
-/builds/
+# Temp files Godot's Git plugin leaves behind
+addons/godot-git-plugin/lib/~*
+
+# Computer junk
+*.tmp
+*.TMP
+Thumbs.db
+desktop.ini
+.DS_Store
