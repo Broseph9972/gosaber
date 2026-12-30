@@ -7,6 +7,8 @@ const BLOCK = preload("res://block.tscn")
 func _ready():
 	$MenuButton.pressed.connect(go_to_menu)
 	$Conductor.finished.connect(go_to_menu)  # when the song ends
+	if Settings.chosen_map != "":
+		map_path = Settings.chosen_map  # picked in the level select
 	if not FileAccess.file_exists(map_path):
 		map_path = "res://maps/test.json"  # downloaded maps aren't in exports
 	load_song(map_path.get_base_dir())

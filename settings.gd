@@ -7,6 +7,7 @@ const DEFAULT_RIGHT := Color.CYAN
 
 var left_color := DEFAULT_LEFT
 var right_color := DEFAULT_RIGHT
+var chosen_map := ""  # set by the level select, not saved
 
 func _ready():
 	load_settings()
